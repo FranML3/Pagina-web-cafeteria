@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/*fuente externas*/
+@font-face {
+    font-family: 'Handle';
+    src: url(fuentes/Handlee/Handlee-Regular.ttf);
+}
+
+/*cabecera y menu*/
+.cabecera{
+    display: flex;
+}
+
+.logo{
+    background-color: #5F533B;
+    width: 5%;
+}
+
+.imagen_logo{
+    width: 100%;
+}
+
+.menu{
+    background-color: #D6B17C;
+    width: 95%;
+
+    display: flex;
+}
+
+.opcion_menu_principal{
+    flex: 1;
+    text-decoration: none;
+    color: inherit;
+    text-align: center;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 3vw;
+    
+}
+
+/*elementos principales*/
+
+.contenido{
+    background-color: #F7EBD3;
+}
+
+.principal{
+    display: flex;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.etiqueta_principal{
+    background-color: #6A3611;
+    width: 100%;
+    height: 13%;
+    position: absolute;
+    
+    text-align: center;
+    color: #E7DAD4;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 5vw;
+}
+
+.imagen_principal{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.imagen_principal img{
+    display: block;
+}
+
+/*productos*/
+.productos{
+    display: flex;
+    margin: 0%;
+    padding: 0%;
+
+    height: 100vh;
+}
+
+.articulo{
+    flex: 1;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.titulo_producto{
+    color: white;
+    
+    text-align: center;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 3vw;
+    padding: 10px;
+
+    height: 10vh;
+}
+
+.imagen_producto{
+    width: 100%;
+    height: 50vh;
+    overflow: hidden;
+}
+
+.imagen_producto img{
+    display: block;
+}
+
+.descripcion_producto{
+    color: white;
+
+    text-align: center;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 2vw;
+    padding: 8px;
+
+    height: 40vh;
+}
+
+.art_1
+{background-color: #7F8287;}
+
+.art_2
+{background-color: #425347;}
+
+.art_3
+{background-color: #724425;}
+/*nosotros*/
+.presentacion{
+    overflow: hidden;
+    position: relative;
+    height: 100vh;
+}
+
+.imagen_nosotros{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.imagen_nosotros img{
+    display: block;
+}
+
+.texto_nosotros{
+    background-color:#3F2D24;
+    width: 100vw;
+    position: absolute;
+    bottom: 10%;
+
+    text-align: center;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 4vw;
+    padding: 8px;
+    color: white;
+}
+
+/*contacto*/
+.area_contacto{
+    display: flex;
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.imagen_contacto{
+    position: relative;
+    width: 60%;
+    height: 100vh;
+    overflow: hidden;
+    right: 100px;
+}
+
+.imagen_contacto img{
+    display: block;
+}
+
+.formulario_contacto{
+    width: 40%;
+    padding: 0px;
+}
+
+.titulo_contacto{
+    text-align: center;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 3vw;
+    padding: 10px;
+}
+
+.texto_formulario{
+    text-align: left;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 3vw;
+}
+
+.texto_formulario input ,textarea{
+    text-align: left;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 3vw;
+}
+
+/*footer*/
+.piedepagina{
+    display: flex;
+    background-color: #D1B697;
+    padding-top: 20px;
+}
+
+.pie_logotipo{
+    width: 10%;
+}
+
+.redes{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-content: center;
+}
+
+.red_social{
+    width: 50%;
+    display: flex;
+    padding: 10px;
+    align-content: center;
+}
+
+.icono_red{
+    margin-right: 10px;
+    align-content: center;
+    padding-left: 10vh;
+}
+
+.texto_red{
+    text-align: center;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 2vw;
+    padding: 10px;
+}
+
+.redes_derechos{
+    width: 90%;
+    height: 50%;
+}
+
+.derechos{
+    text-align: center;
+    align-content: center;
+    font-family: 'Handle', sans-serif;
+    font-size: 2vw;
+    padding: 10px;
+}

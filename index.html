@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Cafe Aromas</title>
+        <meta charset="utf-8">
+        <meta name="description" content="cafeteria">
+        <meta name="keywords" content="bebidas">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="estilosresponsive.css">
+        <link rel="stylesheet" href="mediaqueries.css">
+    </head>
+
+    <body class="pagina">
+
+        <header class="contenedor cabecera">
+
+            <div class="caja logo">
+                <img class="imagen_logo" src="imagenes/logo cafe aromas.png" >
+            </div>
+
+            <nav class="caja menu">
+                <a class="opcion_menu_principal" href="#INICIO">INICIO</a>
+                <a class="opcion_menu_principal" href="#PRODUCTOS">PRODUCTOS</a>
+                <a class="opcion_menu_principal" href="#NOSOTROS">NOSOTROS</a>
+                <a class="opcion_menu_principal" href="#CONTACTO">CONTACTO</a>
+            </nav>
+
+        </header>
+
+        <main class="contenedor contenido">
+            <section class ="caja principal" id="INICIO">
+                <div class="portada">   
+                    <div class = "etiqueta_principal">El Mejor Cafe artesanal de la region</div>
+                    <div class = "imagen_principal"><img src="imagenes/Fondo.jpg" width="100%" height="100%"></div>
+                </div>
+            </section>
+            
+            <section class ="caja productos">
+                <div class="articulo " id="PRODUCTOS">
+                    <div class="titulo_producto art_1">Cafe Negro</div>
+                    <div class="imagen_producto"><img src="imagenes/cafe negro.jpg" width="100%" height="100%"></div>
+                    <div class="descripcion_producto art_1">
+                        Se caracteriza por su sabor intenso y a menudo amargo, apreciado 
+                        por los amantes del café que buscan su sabor puro.
+                    </div>
+                </div>
+                <div class="articulo">
+                    <div class="titulo_producto art_2">Cafe Capuchino</div>
+                    <div class="imagen_producto"><img src="imagenes/cafe capuchino.jpg" width="100%" height="100%"></div>
+                    <div class="descripcion_producto art_2">
+                        Consta de tres capas, la primera es un café expresso, la segunda leche 
+                        al vapor y por último se agrega una capa de espuma de leche.
+                    </div>
+                </div>
+                <div class="articulo">
+                    <div class="titulo_producto art_3">Cafe Mocha</div>
+                    <div class="imagen_producto"><img src="imagenes/cafe mocha.jpg" width="100%" height="100%"></div>
+                    <div class="descripcion_producto art_3">
+                        Es el resultado de la unión del café y el chocolate,  sabor ligero y dulce.
+                    </div>
+                </div>
+            </section>
+
+            <section class ="caja nosotros">
+                <div class="presentacion" id="NOSOTROS">
+                    <div class = "imagen_nosotros"><img src="imagenes/cultivar-mano-poniendo-azucar-en-el-cafe.jpg" width="100%" height="100%"></div>
+                    <div class="texto_nosotros">
+                        <p>Más de 10 años cultivando y seleccionando granos de café 100% artesanal.</p>
+                        <p>Nuestro compromiso es ofrecer un producto fresco, con el auténtico sabor de la región,</p>
+                        <p>apoyando siempre a productores locales y promoviendo el comercio justo.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class ="caja contacto">
+                <div class="area_contacto" id="CONTACTO">
+                    <div class = "imagen_contacto"><img src="imagenes/cuchara-arte-saco-negro-taza.jpg" width="100%" height="100%"></div>
+                    <div class="formulario_contacto">
+                        <p class="titulo_contacto">CONTACTANOS</p>
+                        <form class="texto_formulario">
+                            <label for="nombre">Nombre:</label><br>
+                            <input type="text" id="nombre" name="nombre" size="28"><br>
+                            <label for="email">Email:</label><br>
+                            <input type="email" id="email" name="email" size="28"><br>
+                            <label for="mensaje">Mensaje:</label><br>
+                            <textarea id="mensaje" name="mensaje" rows="3" cols="30"></textarea><br>
+                            <input type="submit" value="Enviar">
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="caja piedepagina">
+
+                <div class="pie_logotipo"  id="REDES">
+                    <img class ="imagen_pie" src="imagenes/logo cafe aromas.png" width="80%" alt="logo">
+                </div>
+
+                <div class="redes_derechos">
+                    <div class="redes">
+                        <div class="red_social">
+                                <img class="icono_red" src="imagenes/icoface.png" width="10%" alt="icono">
+                            <div class="texto_red">
+                                CafeAromasTradicional
+                            </div>
+                        </div>
+
+                        <div class="red_social" >
+                            <img class="icono_red" src="imagenes/icoinsta.png" width="10%" alt="icono">
+                            <div class="texto_red">
+                                CafeAromasTradicional
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="derechos">
+                        © 2025 Café Aromas - Todos los derechos reservados
+                    </div>
+
+                </div>
+            </footer>
+
+        </main>
+    </body>
+</html>
